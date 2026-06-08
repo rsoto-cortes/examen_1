@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo general para la ventana principal */
+QMainWindow {
+    background-color: #f9f9f9;   /* Fondo claro y limpio */
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;              /* Texto gris oscuro para buena legibilidad */
+}
+
+/* Barra de menús */
+QMenuBar {
+    background-color: #ffffff;
+    font-size: 16px;
+    color: #333333;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 6px 12px;
+}
+
+QMenuBar::item:selected {
+    background: #e6f0ff;         /* Azul muy claro al pasar el cursor */
+    color: #1a73e8;              /* Azul profesional */
+}
+
+/* Menús desplegables */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    font-size: 16px;
+    color: #333333;
+}
+
+QMenu::item {
+    padding: 6px 20px;
+}
+
+QMenu::item:selected {
+    background-color: #e6f0ff;
+    color: #1a73e8;
+}
+
+/* Acciones (QAction se estiliza a través de QMenu/QMenuBar) */
+QAction {
+    font-size: 16px;
+    color: #333333;
+}
+
+/* Barra de estado */
+QStatusBar {
+    background-color: #f1f1f1;
+    font-size: 16px;
+    color: #333333;
+    border-top: 1px solid #dcdcdc;
+}
+
+QStatusBar::item {
+    border: none;
+    padding: 4px 8px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>34</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuPrimer_Parcial">
+    <property name="title">
+     <string>Primer Parcial</string>
+    </property>
+    <addaction name="actionTriangulo"/>
+    <addaction name="actionRectangulo"/>
+    <addaction name="actionCirculo"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuPrimer_Parcial"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionTriangulo">
+   <property name="text">
+    <string>Triangulo</string>
+   </property>
+  </action>
+  <action name="actionRectangulo">
+   <property name="text">
+    <string>Rectangulo</string>
+   </property>
+  </action>
+  <action name="actionCirculo">
+   <property name="text">
+    <string>Circulo</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
